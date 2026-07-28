@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Proyectos favoritos del portafolio - Ingeniero en Sistemas y Desarrollador Web Junior." />
+    <title>Proyectos - Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="../index.html" class="topbar__back">&larr; Inicio</a>
+    <span class="topbar__divider"></span>
+    <span class="topbar__section">Proyectos</span>
+  </header>
+
+  <main class="page">
+    <section class="project">
+      <div class="project__header">
+        <h1 class="project__title">NovaNet</h1>
+      </div>
+
+      <section class="slider-3d" aria-label="Galeria del proyecto NovaNet">
+        <div class="slider-3d__scene" id="scene">
+          <div class="slider-3d__card slider-3d__card--active" data-index="0">
+            <img src="imagenesproyectos/novaNet/agente.png" alt="NovaNet - Agente de red" />
+          </div>
+          <div class="slider-3d__card" data-index="1">
+            <img src="imagenesproyectos/novaNet/red.png" alt="NovaNet - Arquitectura de red" />
+          </div>
+          <div class="slider-3d__card" data-index="2">
+            <img src="imagenesproyectos/novaNet/caso%20real.png" alt="NovaNet - Caso real de uso" />
+          </div>
+        </div>
+        <button class="slider-3d__btn slider-3d__btn--prev" aria-label="Anterior">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="slider-3d__btn slider-3d__btn--next" aria-label="Siguiente">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="slider-3d__dots" id="sliderDots"></div>
+        <div class="slider-3d__progress" id="sliderProgress"></div>
+        <div class="slider-3d__counter" id="sliderCounter"></div>
+      </section>
+
+      <div class="project__info">
+        <h2 class="project__info-title">NovaNet</h2>
+        <p class="project__info-desc">NovaNet es un sistema de atencion al cliente para un proveedor de internet ISP. Incluye un agente de chat que maneja soporte tecnico, gestion de pagos y ventas de planes de internet, ademas de un simulador de red ISP que permite visualizar y gestionar el estado de los routers.</p>
+      </div>
+
+      <a href="https://github.com/stebanagudelo70-code/NovaNet" target="_blank" rel="noopener noreferrer" class="github-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        Ver en GitHub
+      </a>
+    </section>
+
+    <div class="project-divider"></div>
+
+    <section class="project">
+        <div class="project__header">
+          <h1 class="project__title">MediBot</h1>
+        </div>
+
+        <section class="slider-3d" aria-label="Galeria del proyecto MediBot">
+          <div class="slider-3d__scene" id="scene2">
+            <div class="slider-3d__card slider-3d__card--active">
+              <img src="imagenesproyectos/medibot/telegram.png" alt="MediBot - Telegram" />
+            </div>
+            <div class="slider-3d__card">
+              <img src="imagenesproyectos/medibot/web.png" alt="MediBot - Web" />
+            </div>
+            <div class="slider-3d__card">
+              <img src="imagenesproyectos/medibot/paciente.png" alt="MediBot - Paciente" />
+            </div>
+          </div>
+          <button class="slider-3d__btn slider-3d__btn--prev" aria-label="Anterior">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="slider-3d__btn slider-3d__btn--next" aria-label="Siguiente">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <div class="slider-3d__dots"></div>
+          <div class="slider-3d__progress"></div>
+          <div class="slider-3d__counter"></div>
+        </section>
+
+        <div class="project__info">
+          <h2 class="project__info-title">MediBot</h2>
+          <p class="project__info-desc">Asistente virtual de citas medicas: ayuda a agendar, cancelar y consultar citas; responde saludos y guia al usuario en el uso de la plataforma.</p>
+        </div>
+
+        <a href="https://github.com/stebanagudelo70-code/MediBot" target="_blank" rel="noopener noreferrer" class="github-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          Ver en GitHub
+        </a>
+      </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="animacion.js"></script>
+</body>
+</html>
